@@ -1,6 +1,4 @@
-# UniForge3D: Joint 3D Reconstruction and Generation in a Shared Anchor-Guided Space
-
-**ICLR 2027**
+# [ICLR2027]UniForge3D: Joint 3D Reconstruction and Generation in a Shared Anchor-Guided Space
 
 Wenjue Chen<sup>1,&#42;</sup>, Wenyue Chen<sup>1,2,&#42;</sup>, Heliang Zheng<sup>2</sup>, Rongfei Jia<sup>2</sup>, Yuan Liu<sup>3,&dagger;</sup>, Meng Li<sup>1,&dagger;</sup>
 
